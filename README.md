@@ -32,3 +32,4 @@ Or pass arguments to skip the questions:
 Thanks!
 By @Blogerwiki Of Namepros!
 
+Donations❤ - https://www.paypal.com/donate/?hosted_button_id=9MMFYZY8J62C4
